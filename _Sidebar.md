@@ -16,4 +16,4 @@ Table of Contents
 - [Handling File Uploads](Handling-File-Uploads)
 
 ## API Docs
-[**View API Docs**](https://kunalvarma05.github.io/dropbox-php-sdk/)
+[**View API Docs**](https://davidsneighbour.github.io/dropbox-php-sdk/)
