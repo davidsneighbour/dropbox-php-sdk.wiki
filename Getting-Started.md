@@ -12,7 +12,7 @@ Installation
 ============
 The Dropbox PHP SDK can be installed through **Composer**.
 ```sh
-$ php composer require kunalvarma05/dropbox-php-sdk
+$ php composer require davidsneighbour/dropbox-php-sdk
 ```
 
 [**Configuration**](Configuration)
